@@ -182,44 +182,7 @@ All routes are prefixed with `/api`. Protected routes require
 | PUT    | `/users/:id`                  | Admin                           | Update role / status          |
 | DELETE | `/users/:id`                    | Admin                           | Delete a user                  |
 
-## Uploading this project to GitHub
 
-If this is a brand-new repo:
-
-```bash
-cd flowdesk          # the folder containing backend/ and frontend/
-git init
-git add .
-git commit -m "Initial commit: role-based task manager (MERN)"
-git branch -M main
-```
-
-Create an empty repository on GitHub (no README/license, since you already
-have them locally), then:
-
-```bash
-git remote add origin https://github.com/<your-username>/flowdesk.git
-git push -u origin main
-```
-
-If you use the GitHub CLI instead:
-
-```bash
-gh repo create flowdesk --public --source=. --remote=origin --push
-```
-
-A few things worth doing before/after you push, since this is a resume
-project:
-
-- Double-check `backend/.env` and `frontend/.env` are NOT committed —
-  they're already covered by `.gitignore`, but it's worth confirming with
-  `git status` before your first commit.
-- Add a few screenshots or a short GIF of the board to this README once
-  you've run the app locally — recruiters skim, and a visual sells the
-  project faster than the text does.
-- Consider deploying it (Render/Railway for the API, Vercel/Netlify for the
-  frontend, MongoDB Atlas for the database) and linking the live demo at the
-  top of this README.
 
 ## Possible extensions
 
